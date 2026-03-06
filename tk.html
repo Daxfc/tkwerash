@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta charset="UTF-8">
+      <link rel="stylesheet" href="tk.css">
+      <title>Mazen Ramadan</title>
+    </head>
+    <img src="gear.png" id="gear" alt="Settings">
+    <body>
+      <p id="error">ولا:اتأكد انت كاتب في كل الخانات</p>
+      <div class="settings" id="stngs">
+        <p class="se-txt">عدد الاعمده</p>
+        <button class="s-btn" id="fBtn">10</button>
+        <button class="s-btn" id="sBtn">9</button>
+        <button class="s-btn" id="tBtn">8</button>
+        <button class="s-btn" id="foBtn">7</button>
+        <button class="s-btn" id="fiBtn">6</button>
+      </div>
+      <div class="table-wrapper">
+      <table border="1" class="table1">
+        <tr>
+            <td class="f1" id="AaE"><input type="number" placeholder="Empty" class="f2" id="Da"></td>
+            <td class="f1" id="AbE"><input type="number" placeholder="Empty" class="f2" id="Db"></td>
+            <td class="f1" id="AcE"><input type="number" placeholder="Empty" class="f2" id="Dc"></td>
+            <td class="f1" id="AdE"><input type="number" placeholder="Empty" class="f2" id="Dd"></td>
+            <td class="f1" id="AeE"><input type="number" placeholder="Empty" class="f2" id="De"></td>
+            <td class="f1" id="AfE"><input type="number" placeholder="Empty" class="f2" id="Df"></td>
+            <td class="f1" id="AgE"><input type="number" placeholder="Empty" class="f2" id="Dg"></td>
+            <td class="f1" id="AhE"><input type="number" placeholder="Empty" class="f2" id="Dh"></td>
+            <td class="f1" id="AiE"><input type="number" placeholder="Empty" class="f2" id="Di"></td>
+            <td class="f1" id="AjE"><input type="number" placeholder="Empty" class="f2" id="Dj"></td>
+            <td class="f1" id="a">مقاس منخل مم</td>
+        </tr>
+        <tr>
+            <td class="f1" id="BaE"><input type="number" placeholder="Empty" class="f2" id="Aa"></td>
+            <td class="f1" id="BbE"><input type="number" placeholder="Empty" class="f2" id="Ab"></td>
+            <td class="f1" id="BcE"><input type="number" placeholder="Empty" class="f2" id="Ac"></td>
+            <td class="f1" id="BdE"><input type="number" placeholder="Empty" class="f2" id="Ad"></td>
+            <td class="f1" id="BeE"><input type="number" placeholder="Empty" class="f2" id="Ae"></td>
+            <td class="f1" id="BfE"><input type="number" placeholder="Empty" class="f2" id="Af"></td>
+            <td class="f1" id="BgE"><input type="number" placeholder="Empty" class="f2" id="Ag"></td>
+            <td class="f1" id="BhE"><input type="number" placeholder="Empty" class="f2" id="Ah"></td>
+            <td class="f1" id="BiE"><input type="number" placeholder="Empty" class="f2" id="Ai"></td>
+            <td class="f1" id="BjE"><input type="number" placeholder="Empty" class="f2" id="Aj"></td>
+            <td class="f1" id="a">للمار الكلي للرمل%</td>
+        </tr>
+        <tr>
+            <td class="f1" id="CaE"><input type="number" placeholder="Empty" class="f2" id="Ba"></td>
+            <td class="f1" id="CbE"><input type="number" placeholder="Empty" class="f2" id="Bb"></td>
+            <td class="f1" id="CcE"><input type="number" placeholder="Empty" class="f2" id="Bc"></td>
+            <td class="f1" id="CdE"><input type="number" placeholder="Empty" class="f2" id="Bd"></td>
+            <td class="f1" id="CeE"><input type="number" placeholder="Empty" class="f2" id="Be"></td>
+            <td class="f1" id="CfE"><input type="number" placeholder="Empty" class="f2" id="Bf"></td>
+            <td class="f1" id="CgE"><input type="number" placeholder="Empty" class="f2" id="Bg"></td>
+            <td class="f1" id="ChE"><input type="number" placeholder="Empty" class="f2" id="Bh"></td>
+            <td class="f1" id="CiE"><input type="number" placeholder="Empty" class="f2" id="Bi"></td>
+            <td class="f1" id="CjE"><input type="number" placeholder="Empty" class="f2" id="Bj"></td>
+            <td class="f1" id="a">للمار الكلي للزلط%</td>
+        </tr>
+        <tr>
+            <td class="f1" id="DaE"><input type="number" placeholder="Empty" class="f2" id="Ca"></td>
+            <td class="f1" id="DbE"><input type="number" placeholder="Empty" class="f2" id="Cb"></td>
+            <td class="f1" id="DcE"><input type="number" placeholder="Empty" class="f2" id="Cc"></td>
+            <td class="f1" id="DdE"><input type="number" placeholder="Empty" class="f2" id="Cd"></td>
+            <td class="f1" id="DeE"><input type="number" placeholder="Empty" class="f2" id="Ce"></td>
+            <td class="f1" id="DfE"><input type="number" placeholder="Empty" class="f2" id="Cf"></td>
+            <td class="f1" id="DgE"><input type="number" placeholder="Empty" class="f2" id="Cg"></td>
+            <td class="f1" id="DhE"><input type="number" placeholder="Empty" class="f2" id="Ch"></td>
+            <td class="f1" id="DiE"><input type="number" placeholder="Empty" class="f2" id="Ci"></td>
+            <td class="f1" id="DjE"><input type="number" placeholder="Empty" class="f2" id="Cj"></td>
+            <td class="f1" id="a">معامل الانتفاش</td>
+        </tr>
+      </table>
+      </div>
+      <div class="buttons">
+        <button id="clear" class="btn">مسح الكل</button><button id="run" class="btn">احسب</button>
+        <input type="number" id="gravel" placeholder="نسبة الزلط" class="pro"><input type="number" id="sand" placeholder="نسبة الرمل" class="pro">
+      </div>
+      <div class="table-wrapper">
+      <table border="1" class="table2">
+        <tr>
+          <td class="f3" id="Ea"></td>
+          <td class="f3" id="Eb"></td>
+          <td class="f3" id="Ec"></td>
+          <td class="f3" id="Ed"></td>
+          <td class="f3" id="Ee"></td>
+          <td class="f3" id="Ef"></td>
+          <td class="f3" id="Eg"></td>
+          <td class="f3" id="Eh"></td>
+          <td class="f3" id="Ei"></td>
+          <td class="f3" id="Ej"></td>
+          <td class="f4" id="a">مقاس منخل مم</td>
+        </tr>
+        <tr>
+          <td class="f3" id="Fa"></td>
+          <td class="f3" id="Fb"></td>
+          <td class="f3" id="Fc"></td>
+          <td class="f3" id="Fd"></td>
+          <td class="f3" id="Fe"></td>
+          <td class="f3" id="Ff"></td>
+          <td class="f3" id="Fg"></td>
+          <td class="f3" id="Fh"></td>
+          <td class="f3" id="Fi"></td>
+          <td class="f3" id="Fj"></td>
+          <td class="f4" id="a">للمار الكلي للرمل%</td>
+        </tr>
+        <tr>
+          <td class="f3" id="Ga"></td>
+          <td class="f3" id="Gb"></td>
+          <td class="f3" id="Gc"></td>
+          <td class="f3" id="Gd"></td>
+          <td class="f3" id="Ge"></td>
+          <td class="f3" id="Gf"></td>
+          <td class="f3" id="Gg"></td>
+          <td class="f3" id="Gh"></td>
+          <td class="f3" id="Gi"></td>
+          <td class="f3" id="Gj"></td>
+          <td class="f4" id="a">للمار الكلي للزلط%</td>
+        </tr>
+        <tr>
+          <td class="f3" id="Ha"></td>
+          <td class="f3" id="Hb"></td>
+          <td class="f3" id="Hc"></td>
+          <td class="f3" id="Hd"></td>
+          <td class="f3" id="He"></td>
+          <td class="f3" id="Hf"></td>
+          <td class="f3" id="Hg"></td>
+          <td class="f3" id="Hh"></td>
+          <td class="f3" id="Hi"></td>
+          <td class="f3" id="Hj"></td>
+          <td class="f4" id="aaA">رمل%?</td>
+        </tr>
+        <tr>
+          <td class="f3" id="Ia"></td>
+          <td class="f3" id="Ib"></td>
+          <td class="f3" id="Ic"></td>
+          <td class="f3" id="Id"></td>
+          <td class="f3" id="Ie"></td>
+          <td class="f3" id="If"></td>
+          <td class="f3" id="Ig"></td>
+          <td class="f3" id="Ih"></td>
+          <td class="f3" id="Ii"></td>
+          <td class="f3" id="Ij"></td>
+          <td class="f4" id="aaB">زلط%?</td>
+        </tr>
+        <tr>
+          <td class="f3" id="Ja"></td>
+          <td class="f3" id="Jb"></td>
+          <td class="f3" id="Jc"></td>
+          <td class="f3" id="Jd"></td>
+          <td class="f3" id="Je"></td>
+          <td class="f3" id="Jf"></td>
+          <td class="f3" id="Jg"></td>
+          <td class="f3" id="Jh"></td>
+          <td class="f3" id="Ji"></td>
+          <td class="f3" id="Jj"></td>
+          <td class="f4" id="a">للمار الكلي خليط%</td>
+        </tr>
+        <tr>
+          <td class="f3" id="Ka"></td>
+          <td class="f3" id="Kb"></td>
+          <td class="f3" id="Kc"></td>
+          <td class="f3" id="Kd"></td>
+          <td class="f3" id="Ke"></td>
+          <td class="f3" id="Kf"></td>
+          <td class="f3" id="Kg"></td>
+          <td class="f3" id="Kh"></td>
+          <td class="f3" id="Ki"></td>
+          <td class="f3" id="Kj"></td>
+          <td class="f4" id="a">للمار الكلي لكل مقاس%</td>
+        </tr>
+        <tr>
+          <td class="f3" id="Ma"></td>
+          <td class="f3" id="Mb"></td>
+          <td class="f3" id="Mc"></td>
+          <td class="f3" id="Md"></td>
+          <td class="f3" id="Me"></td>
+          <td class="f3" id="Mf"></td>
+          <td class="f3" id="Mg"></td>
+          <td class="f3" id="Mh"></td>
+          <td class="f3" id="Mi"></td>
+          <td class="f3" id="Mj"></td>
+          <td class="f4" id="a">للمار الكلي للخليط بعد الانتفاش%</td>
+        </tr>
+      </table>
+      </div>
+      <script src="tk.js"></script>
+    </body>
+</html>
